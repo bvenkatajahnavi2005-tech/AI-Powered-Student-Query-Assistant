@@ -1,7 +1,7 @@
 
 // 1. n8n Production Webhook URL
 // Replace this placeholder with your new webhook URL when deploying.
-const WEBHOOK_URL = "YOUR_N8N_PRODUCTION_WEBHOOK_URL";
+const WEBHOOK_URL = "https://automation-work.app.n8n.cloud/webhook/3e2db931-5eb4-4e30-b559-da426c4fa81b";
 
 // 2. Get HTML elements
 const form = document.getElementById("questionForm");
