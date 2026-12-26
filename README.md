@@ -1,5 +1,10 @@
 # AI-Powered Student Query Assistant Using n8n
 
+## 🚀 Live Demo
+
+Click here to try the AI-Powered Resume Analyser:  https://ai-powered-student-query-assistant.netlify.app
+
+
 ## Project Overview
 The AI-Powered Student Query Assistant is a beginner-level automation project developed using n8n and Google Gemini. It helps students get answers to their technical questions through an AI-powered workflow.
 
